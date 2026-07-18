@@ -4,6 +4,7 @@
   },
   "deploy": {
     "startCommand": "python main.py",
+    "sleepApplication": true,
     "restartPolicyType": "NEVER"
   }
 }
